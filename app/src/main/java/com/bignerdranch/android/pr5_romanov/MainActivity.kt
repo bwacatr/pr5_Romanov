@@ -1,7 +1,7 @@
 package com.bignerdranch.android.pr5_romanov
-
-import android.os.Bundle
 import androidx.activity.ComponentActivity
+import android.os.Bundle
+
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme

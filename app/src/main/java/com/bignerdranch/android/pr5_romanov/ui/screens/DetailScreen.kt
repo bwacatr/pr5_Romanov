@@ -78,7 +78,7 @@ fun DetailScreen(productId: Int, navHostController: NavHostController) {
             modifier = Modifier
                 .fillMaxSize()
                 .padding(paddingValues)
-                .padding(16.dp),
+                .padding(15.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             Text(

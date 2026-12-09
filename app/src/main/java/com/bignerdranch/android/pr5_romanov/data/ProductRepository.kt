@@ -49,10 +49,10 @@ object ProductRepository {
     }
 
     fun formatAmount(amount: Int): String {
-        return String.format("% шт.", amount)
+        return String.format("%d шт.", amount)
     }
 
     fun formatAmountTea(amount: Int): String {
-        return String.format("% пачек", amount)
+        return String.format("%d пачек", amount)
     }
 }
